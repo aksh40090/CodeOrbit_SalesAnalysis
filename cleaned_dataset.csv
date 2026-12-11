@@ -1,0 +1,121 @@
+Order_ID,Order_Date,Product,Category,Region,Quantity,Unit_Price,Customer_ID
+ORD0001,2026-01-07,Smartphone,Electronics,South,5.0,22000.0,CUST015
+ORD0002,2026-01-27,Monitor,Electronics,West,2.0,12000.0,CUST003
+ORD0003,2026-01-24,Laptop,Electronics,South,4.0,45000.0,CUST033
+ORD0004,2026-01-07,Pen Set,Stationery,West,4.0,150.0,CUST015
+ORD0005,2026-05-31,Unknown,Furniture,North,5.0,9000.0,CUST011
+ORD0006,2026-03-29,Office Chair,Furniture,South,5.0,6500.0,CUST014
+ORD0007,2026-01-27,Headphones,Accessories,West,2.0,1800.0,CUST007
+ORD0008,2026-03-30,Laptop,Accessories,North,5.0,1800.0,CUST030
+ORD0009,2026-02-01,Notebook,Stationery,North,7.0,80.0,CUST036
+ORD0010,2026-04-03,Mouse,Accessories,North,4.0,500.0,CUST003
+ORD0011,2026-03-16,Keyboard,Accessories,South,2.0,1000.0,CUST007
+ORD0012,2026-03-13,Office Chair,Furniture,East,8.0,6500.0,CUST011
+ORD0013,2026-04-01,Headphones,Accessories,East,4.0,1800.0,CUST045
+ORD0014,2026-02-13,Smartphone,Electronics,Unknown,4.0,22000.0,CUST030
+ORD0015,2026-03-11,Office Chair,Furniture,East,4.0,6500.0,CUST004
+ORD0016,2026-01-09,Keyboard,Accessories,West,4.0,1000.0,CUST018
+ORD0017,2026-02-24,Smartphone,Electronics,South,6.0,22000.0,CUST042
+ORD0018,2026-04-12,Desk,Furniture,South,8.0,9000.0,CUST017
+ORD0019,2026-03-05,Monitor,Accessories,West,5.0,12000.0,CUST038
+ORD0020,2026-04-03,Office Chair,Furniture,South,4.0,6500.0,CUST033
+ORD0021,2026-01-24,Desk,Furniture,North,1.0,9000.0,CUST010
+ORD0022,2026-04-19,Monitor,Electronics,West,2.0,12000.0,CUST025
+ORD0023,2026-04-30,Pen Set,Stationery,North,4.0,150.0,CUST044
+ORD0024,2026-05-18,Smartphone,Electronics,East,5.0,22000.0,CUST008
+ORD0025,2026-04-22,Mouse,Accessories,West,3.0,500.0,CUST001
+ORD0026,2026-05-09,Mouse,Accessories,North,3.0,500.0,CUST041
+ORD0027,2026-05-10,Mouse,Accessories,South,4.0,500.0,CUST024
+ORD0028,2026-05-19,Monitor,Electronics,East,1.0,12000.0,CUST032
+ORD0029,2026-01-29,Laptop,Electronics,East,6.0,45000.0,CUST016
+ORD0030,2026-03-03,Laptop,Electronics,South,2.0,45000.0,CUST032
+ORD0031,2026-05-17,Smartphone,Electronics,South,3.0,22000.0,CUST043
+ORD0032,2026-05-21,Desk,Furniture,East,3.0,9000.0,CUST034
+ORD0033,2026-04-19,Pen Set,Stationery,South,4.0,150.0,CUST020
+ORD0034,2026-04-06,Office Chair,Furniture,West,8.0,6500.0,CUST008
+ORD0035,2026-02-27,Keyboard,Accessories,East,2.0,1000.0,CUST002
+ORD0036,2026-05-22,Pen Set,Stationery,South,4.0,150.0,CUST001
+ORD0037,2026-01-16,Smartphone,Electronics,North,4.0,22000.0,CUST003
+ORD0038,2026-01-19,Headphones,Accessories,East,4.0,6500.0,CUST043
+ORD0039,2026-02-24,Desk,Furniture,West,3.0,9000.0,CUST016
+ORD0040,2026-04-15,Desk,Furniture,North,4.0,9000.0,CUST007
+ORD0041,2026-04-01,Office Chair,Furniture,West,7.0,6500.0,CUST030
+ORD0042,2026-01-26,Laptop,Electronics,West,1.0,45000.0,CUST022
+ORD0043,2026-03-05,Smartphone,Electronics,South,4.0,22000.0,CUST035
+ORD0044,2026-02-05,Headphones,Furniture,South,7.0,9000.0,CUST018
+ORD0045,2026-03-05,Desk,Furniture,West,2.0,9000.0,CUST036
+ORD0046,2026-01-13,Smartphone,Electronics,North,1.0,22000.0,CUST016
+ORD0047,2026-04-15,Monitor,Electronics,West,8.0,12000.0,CUST014
+ORD0048,2026-01-16,Office Chair,Furniture,West,3.0,12000.0,CUST001
+ORD0049,2026-03-09,Office Chair,Furniture,East,8.0,6500.0,CUST028
+ORD0050,2026-05-05,Notebook,Stationery,South,3.0,80.0,CUST019
+ORD0051,2026-01-15,Keyboard,Accessories,East,1.0,1000.0,CUST004
+ORD0052,2026-05-30,Laptop,Unknown,South,8.0,45000.0,CUST004
+ORD0053,2026-01-21,Notebook,Stationery,North,3.0,80.0,CUST039
+ORD0054,2026-03-02,Smartphone,Electronics,North,7.0,22000.0,CUST037
+ORD0055,2026-05-29,Keyboard,Accessories,North,1.0,1000.0,CUST027
+ORD0056,2026-05-25,Pen Set,Stationery,East,6.0,150.0,CUST014
+ORD0057,2026-03-03,Headphones,Accessories,West,5.0,1800.0,CUST009
+ORD0058,2026-04-28,Mouse,Accessories,North,6.0,500.0,CUST001
+ORD0059,2026-05-25,Desk,Furniture,North,2.0,9000.0,CUST035
+ORD0060,2026-05-10,Keyboard,Accessories,South,5.0,1000.0,CUST023
+ORD0061,2026-03-04,Smartphone,Electronics,East,6.0,22000.0,CUST011
+ORD0062,2026-05-20,Desk,Furniture,North,5.0,9000.0,CUST043
+ORD0063,2026-03-18,Notebook,Stationery,South,2.0,80.0,CUST017
+ORD0064,2026-01-28,Smartphone,Electronics,East,3.0,22000.0,CUST019
+ORD0065,2026-02-23,Pen Set,Stationery,East,6.0,150.0,CUST044
+ORD0066,2026-05-10,Mouse,Accessories,East,8.0,500.0,CUST004
+ORD0067,2026-04-19,Smartphone,Electronics,North,5.0,22000.0,CUST001
+ORD0068,2026-02-03,Headphones,Accessories,South,5.0,1800.0,CUST029
+ORD0069,2026-04-20,Notebook,Stationery,North,1.0,80.0,CUST005
+ORD0070,2026-05-20,Monitor,Electronics,East,1.0,12000.0,CUST038
+ORD0071,2026-02-07,Notebook,Stationery,South,7.0,80.0,CUST003
+ORD0072,2026-04-04,Mouse,Accessories,East,1.0,500.0,CUST014
+ORD0073,2026-01-27,Keyboard,Accessories,West,6.0,1000.0,CUST040
+ORD0074,2026-03-02,Monitor,Electronics,South,3.0,12000.0,CUST027
+ORD0075,2026-02-15,Laptop,Electronics,West,6.0,45000.0,CUST043
+ORD0076,2026-03-10,Keyboard,Accessories,North,3.0,1000.0,CUST025
+ORD0077,2026-03-05,Laptop,Electronics,South,4.0,45000.0,CUST030
+ORD0078,2026-03-20,Headphones,Accessories,South,4.0,1800.0,CUST002
+ORD0079,2026-04-13,Keyboard,Accessories,East,6.0,1000.0,CUST005
+ORD0080,2026-03-31,Mouse,Accessories,East,7.0,500.0,CUST002
+ORD0081,2026-03-08,Smartphone,Electronics,East,3.0,22000.0,CUST003
+ORD0082,2026-04-22,Smartphone,Electronics,East,6.0,22000.0,CUST028
+ORD0083,2026-05-11,Pen Set,Stationery,West,2.0,150.0,CUST037
+ORD0084,2026-03-07,Keyboard,Accessories,West,1.0,1000.0,CUST001
+ORD0085,2026-05-18,Notebook,Stationery,East,4.0,80.0,CUST028
+ORD0086,2026-03-26,Smartphone,Electronics,North,6.0,22000.0,CUST020
+ORD0087,2026-03-21,Notebook,Stationery,East,7.0,80.0,CUST026
+ORD0088,2026-05-22,Mouse,Accessories,South,3.0,500.0,CUST027
+ORD0089,2026-02-14,Office Chair,Furniture,West,5.0,6500.0,CUST036
+ORD0090,2026-03-19,Laptop,Electronics,South,5.0,45000.0,CUST028
+ORD0091,2026-03-24,Pen Set,Stationery,West,8.0,150.0,CUST029
+ORD0092,2026-05-11,Keyboard,Accessories,South,8.0,1000.0,UNKNOWN
+ORD0093,2026-03-14,Smartphone,Electronics,North,6.0,22000.0,CUST016
+ORD0094,2026-02-27,Mouse,Accessories,South,4.0,500.0,CUST002
+ORD0095,2026-03-04,Laptop,Electronics,North,8.0,45000.0,CUST030
+ORD0096,2026-05-28,Office Chair,Furniture,West,4.0,6500.0,CUST032
+ORD0097,2026-03-04,Office Chair,Furniture,North,3.0,6500.0,CUST007
+ORD0098,2026-02-26,Office Chair,Furniture,West,3.0,6500.0,CUST004
+ORD0099,2026-03-05,Notebook,Stationery,West,2.0,80.0,CUST009
+ORD0100,2026-05-16,Desk,Furniture,West,6.0,9000.0,CUST040
+ORD0101,2026-04-20,Notebook,Stationery,South,8.0,80.0,CUST031
+ORD0102,2026-03-08,Desk,Furniture,East,4.0,9000.0,CUST034
+ORD0103,2026-03-03,Desk,Furniture,West,5.0,9000.0,CUST005
+ORD0104,2026-03-02,Mouse,Accessories,East,5.0,500.0,CUST021
+ORD0105,2026-01-21,Notebook,Stationery,South,3.0,80.0,CUST015
+ORD0106,2026-02-09,Office Chair,Furniture,North,4.0,6500.0,CUST027
+ORD0107,2026-03-26,Office Chair,Furniture,West,8.0,6500.0,CUST004
+ORD0108,2026-04-18,Keyboard,Accessories,North,7.0,1000.0,CUST037
+ORD0109,2026-05-03,Office Chair,Furniture,East,1.0,6500.0,CUST020
+ORD0110,2026-04-18,Office Chair,Furniture,West,4.0,6500.0,CUST015
+ORD0111,2026-04-22,Mouse,Accessories,North,8.0,500.0,CUST025
+ORD0112,2026-04-14,Headphones,Accessories,West,3.0,1800.0,CUST009
+ORD0113,2026-05-17,Pen Set,Stationery,West,1.0,150.0,CUST038
+ORD0114,2026-01-07,Pen Set,Stationery,West,2.0,150.0,CUST009
+ORD0115,2026-02-16,Desk,Furniture,East,1.0,9000.0,CUST025
+ORD0116,2026-02-24,Headphones,Accessories,East,8.0,1800.0,CUST022
+ORD0117,2026-03-13,Office Chair,Furniture,East,7.0,6500.0,CUST006
+ORD0118,2026-01-05,Desk,Furniture,East,1.0,9000.0,CUST015
+ORD0119,2026-01-11,Smartphone,Electronics,South,1.0,22000.0,CUST013
+ORD0120,2026-02-09,Laptop,Electronics,South,4.0,45000.0,CUST031
